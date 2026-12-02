@@ -1,0 +1,278 @@
+{
+  "actions": [
+    {
+      "id": "open_hand",
+      "name": "Open Hand",
+      "description": "A basic unarmed attack",
+      "type": "ATTACK",
+      "range": 0,
+      "targeting": {
+        "type": "SINGLE",
+        "maximumTargets": 1
+      },
+      "cost": {
+        "actions": 1,
+        "freeActions": 0
+      },
+      "roll": {
+        "dicePool": {
+          "6": 3
+        },
+        "advantage": 0,
+        "disadvantage": 0,
+        "automaticMaxes": 0,
+        "scalingStat": null
+      },
+      "keywords": ["DYNAMIC", "OFFHAND", "GRAPPLING", "SHOVE", "TRIP"],
+      "effects": [
+        {
+          "type": "DAMAGE",
+          "parameters": {
+            "basePower": 1,
+            "scaleWithSuccesses": true
+          }
+        }
+      ],
+      "tags": [
+        "attack",
+        "weapon",
+        "natural_range",
+        "bludgeoning"
+      ]
+    },
+    {
+      "id": "broadsword",
+      "name": "Broadsword",
+      "description": "A balanced sword with a reliable attack",
+      "type": "ATTACK",
+      "range": 0,
+      "targeting": {
+        "type": "SINGLE",
+        "maximumTargets": 1
+      },
+      "cost": {
+        "actions": 1,
+        "freeActions": 0
+      },
+      "roll": {
+        "dicePool": {
+          "6": 3
+        },
+        "advantage": 0,
+        "disadvantage": 0,
+        "automaticMaxes": 0,
+        "scalingStat": null
+      },
+      "keywords": ["DYNAMIC", "RELIABLE"],
+      "effects": [
+        {
+          "type": "DAMAGE",
+          "parameters": {
+            "basePower": 2,
+            "scaleWithSuccesses": true
+          }
+        }
+      ],
+      "tags": [
+        "attack",
+        "weapon",
+        "natural_range",
+        "slashing",
+        "piercing"
+      ]
+    },
+    {
+      "id": "greatsword",
+      "name": "Greatsword",
+      "description": "A powerful two-handed slashing weapon",
+      "type": "ATTACK",
+      "range": 0,
+      "targeting": {
+        "type": "SINGLE",
+        "maximumTargets": 1
+      },
+      "cost": {
+        "actions": 1,
+        "freeActions": 0
+      },
+      "roll": {
+        "dicePool": {
+          "6": 3
+        },
+        "advantage": 0,
+        "disadvantage": 0,
+        "automaticMaxes": 0,
+        "scalingStat": null
+      },
+      "keywords": ["TWO_HANDED", "STRENGTH", "CLEAVE", "HEAVY"],
+      "effects": [
+        {
+          "type": "DAMAGE",
+          "parameters": {
+            "basePower": 3,
+            "scaleWithSuccesses": true
+          }
+        }
+      ],
+      "tags": [
+        "attack",
+        "weapon",
+        "natural_range",
+        "slashing"
+      ]
+    },
+    {
+      "id": "rapier",
+      "name": "Rapier",
+      "description": "A precise piercing weapon",
+      "type": "ATTACK",
+      "range": 0,
+      "targeting": {
+        "type": "SINGLE",
+        "maximumTargets": 1
+      },
+      "cost": {
+        "actions": 1,
+        "freeActions": 0
+      },
+      "roll": {
+        "dicePool": {
+          "6": 3
+        },
+        "advantage": 0,
+        "disadvantage": 0,
+        "automaticMaxes": 0,
+        "scalingStat": null
+      },
+      "keywords": ["FINESSE", "ANTI_ARMOR", "FLURRY"],
+      "effects": [
+        {
+          "type": "DAMAGE",
+          "parameters": {
+            "basePower": 3,
+            "scaleWithSuccesses": true
+          }
+        }
+      ],
+      "tags": [
+        "attack",
+        "weapon",
+        "natural_range",
+        "piercing"
+      ]
+    },
+    {
+      "id": "maul",
+      "name": "Maul",
+      "description": "A heavy two-handed bludgeoning weapon",
+      "type": "ATTACK",
+      "range": 0,
+      "targeting": {
+        "type": "SINGLE",
+        "maximumTargets": 1
+      },
+      "cost": {
+        "actions": 1,
+        "freeActions": 0
+      },
+      "roll": {
+        "dicePool": {
+          "6": 3
+        },
+        "advantage": 0,
+        "disadvantage": 0,
+        "automaticMaxes": 0,
+        "scalingStat": null
+      },
+      "keywords": ["TWO_HANDED", "STRENGTH", "STAGGER"],
+      "effects": [
+        {
+          "type": "DAMAGE",
+          "parameters": {
+            "basePower": 3,
+            "scaleWithSuccesses": true
+          }
+        }
+      ],
+      "tags": [
+        "attack",
+        "weapon",
+        "natural_range",
+        "bludgeoning"
+      ]
+    },
+    {
+      "id": "rondel_dagger",
+      "name": "Rondel Dagger",
+      "description": "A precise, reliable piercing weapon",
+      "type": "ATTACK",
+      "range": 0,
+      "targeting": {
+        "type": "SINGLE",
+        "maximumTargets": 1
+      },
+      "cost": {
+        "actions": 1,
+        "freeActions": 0
+      },
+      "roll": {
+        "dicePool": {
+          "6": 3
+        },
+        "advantage": 0,
+        "disadvantage": 0,
+        "automaticMaxes": 0,
+        "scalingStat": null
+      },
+      "keywords": ["FINESSE", "ACCURATE", "RELIABLE"],
+      "effects": [
+        {
+          "type": "DAMAGE",
+          "parameters": {
+            "basePower": 1,
+            "scaleWithSuccesses": true
+          }
+        }
+      ],
+      "tags": [
+        "attack",
+        "weapon",
+        "natural_range",
+        "piercing"
+      ]
+    },
+    {
+      "id": "stand",
+      "name": "Stand",
+      "description": "Use 1 Action to stand up from Prone.",
+      "type": "SPECIAL",
+      "range": 0,
+      "targeting": {
+        "type": "SELF",
+        "maximumTargets": 1
+      },
+      "cost": {
+        "actions": 1,
+        "freeActions": 0,
+        "innateMana": 0
+      },
+      "keywords": [],
+      "effects": [
+        {
+          "type": "CONDITION",
+          "parameters": {
+            "condition": "PRONE",
+            "operation": "REMOVE",
+            "removeAll": true
+          }
+        }
+      ],
+      "roll": null,
+      "tags": [
+        "basic_action",
+        "stand",
+        "requires_prone"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "keywords": [
+    {
+      "id": "DYNAMIC",
+      "implemented": true,
+      "rollModifiers": [
+        {
+          "type": "ATTRIBUTE_MODIFIER",
+          "parameters": {
+            "attributes": ["STRENGTH", "FINESSE"],
+            "selection": "HIGHEST_MODIFIER"
+          }
+        }
+      ],
+      "effects": []
+    },
+    {
+      "id": "STRENGTH",
+      "implemented": true,
+      "rollModifiers": [
+        {
+          "type": "ATTRIBUTE_MODIFIER",
+          "parameters": {
+            "attribute": "STRENGTH"
+          }
+        }
+      ],
+      "effects": []
+    },
+    {
+      "id": "FINESSE",
+      "implemented": true,
+      "rollModifiers": [
+        {
+          "type": "ATTRIBUTE_MODIFIER",
+          "parameters": {
+            "attribute": "FINESSE"
+          }
+        }
+      ],
+      "effects": []
+    },
+    {
+      "id": "ACCURATE",
+      "implemented": true,
+      "rollModifiers": [
+        {
+          "type": "ADD_DICE",
+          "parameters": {
+            "dieSize": 6,
+            "count": 1
+          }
+        }
+      ],
+      "effects": []
+    },
+    {
+      "id": "RELIABLE",
+      "implemented": true,
+      "rollModifiers": [
+        {
+          "type": "CLEAR_DISADVANTAGE",
+          "parameters": {}
+        }
+      ],
+      "effects": []
+    },
+    {
+      "id": "OFFHAND",
+      "implemented": false,
+      "rollModifiers": [],
+      "effects": []
+    },
+    {
+      "id": "GRAPPLING",
+      "implemented": false,
+      "rollModifiers": [],
+      "effects": []
+    },
+    {
+      "id": "SHOVE",
+      "implemented": false,
+      "rollModifiers": [],
+      "effects": []
+    },
+    {
+      "id": "TRIP",
+      "implemented": false,
+      "rollModifiers": [],
+      "effects": []
+    },
+    {
+      "id": "TWO_HANDED",
+      "implemented": false,
+      "rollModifiers": [],
+      "effects": []
+    },
+    {
+      "id": "CLEAVE",
+      "implemented": false,
+      "rollModifiers": [],
+      "effects": []
+    },
+    {
+      "id": "HEAVY",
+      "implemented": false,
+      "rollModifiers": [],
+      "effects": []
+    },
+    {
+      "id": "ANTI_ARMOR",
+      "implemented": false,
+      "rollModifiers": [],
+      "effects": []
+    },
+    {
+      "id": "FLURRY",
+      "implemented": false,
+      "rollModifiers": [],
+      "effects": []
+    },
+    {
+      "id": "STAGGER",
+      "implemented": false,
+      "rollModifiers": [],
+      "effects": []
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+package com.github.nickrogg.actions;
+
+///////////////////////////////////////////////////////////////////////////////////
+// script purpose: lists the action categories supported by the simulation
+///////////////////////////////////////////////////////////////////////////////////
+
+public enum ActionType
+{
+    ATTACK,
+    SPELL,
+    MOVEMENT,
+    INTERACTION,
+    ITEM,
+    SPECIAL,
+    PASSIVE
+}

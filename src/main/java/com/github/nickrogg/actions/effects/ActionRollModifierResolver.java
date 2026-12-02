@@ -1,0 +1,10 @@
+package com.github.nickrogg.actions.effects;
+
+///////////////////////////////////////////////////////////////////////////////////
+// script purpose: selects the roll modifier that handles an effect definition
+///////////////////////////////////////////////////////////////////////////////////
+
+public interface ActionRollModifierResolver
+{
+    ActionRollModifier resolve(EffectDefinition definition);
+}

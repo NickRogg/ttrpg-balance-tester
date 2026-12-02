@@ -1,0 +1,10 @@
+package com.github.nickrogg.actions.effects;
+
+///////////////////////////////////////////////////////////////////////////////////
+// script purpose: resolves an effect definition to the handler that applies it
+///////////////////////////////////////////////////////////////////////////////////
+
+public interface ActionEffectResolver
+{
+    ActionEffectDefinition resolve(EffectDefinition definition);
+}
